@@ -35,7 +35,7 @@ const Contact: React.FC = () => {
     <section
       id="contact"
       ref={sectionRef}
-      className="py-20 bg-black"
+      className="py-20 bg-black overflow-x-clip"
     >
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">

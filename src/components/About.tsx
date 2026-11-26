@@ -60,7 +60,7 @@ const About: React.FC = () => {
     <section
       id="about"
       ref={sectionRef}
-      className="py-20 bg-gray-900"
+      className="py-20 bg-gray-900 overflow-x-clip"
     >
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
