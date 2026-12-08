@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Music2, Radio, Users } from 'lucide-react';
+import { ArrowRight, Music2, Radio, Users } from 'lucide-react';
 
 interface ServicePackage {
   title: string;
@@ -145,13 +145,10 @@ const Services: React.FC = () => {
 
                 <a
                   href="#contact"
-                  className={`block text-center py-3 px-5 rounded-full transition-all font-medium ${
-                    pkg.isPopular
-                      ? 'bg-gradient-to-r from-purple-600 to-accent-500 text-white hover:from-purple-700 hover:to-accent-700'
-                      : 'bg-gray-800 text-white hover:bg-gray-700'
-                  }`}
+                  className="flex items-center justify-center gap-2 rounded-full bg-purple-700 px-5 py-3 text-center font-semibold text-white transition-colors hover:bg-purple-600 active:bg-purple-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-300"
                 >
                   Solicită Ofertă
+                  <ArrowRight size={18} aria-hidden="true" />
                 </a>
               </div>
             </div>
