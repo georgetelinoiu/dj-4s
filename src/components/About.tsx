@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import { Award, Music, Users, Star } from 'lucide-react';
+import { Award, Users, Star } from 'lucide-react';
 
 const About: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -72,15 +72,28 @@ const About: React.FC = () => {
           <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-accent-500 mx-auto"></div>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-12 items-center mb-20">
+        <div className="grid md:grid-cols-2 gap-12 items-start mb-20">
           <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
             <div className="relative">
               <div className="absolute -top-4 -left-4 w-32 h-32 md:w-64 md:h-64 bg-gradient-to-br from-purple-600 to-accent-500 opacity-20 rounded-lg"></div>
-              <img
-                src="https://images.pexels.com/photos/2114365/pexels-photo-2114365.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2"
-                alt="DJ performing at an event"
-                className="relative z-10 rounded-lg shadow-xl w-full"
-              />
+              <div className="relative z-10 grid grid-cols-2 gap-4">
+                <img
+                  src={`${import.meta.env.BASE_URL}about-team.jpeg`}
+                  alt="Echipa S4 Music Events la un eveniment"
+                  width={1170}
+                  height={1474}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full rounded-lg object-cover shadow-xl"
+                />
+                <img
+                  src={`${import.meta.env.BASE_URL}about-dj-setup.jpeg`}
+                  alt="Membrii S4 Music Events la pupitrul DJ"
+                  width={1616}
+                  height={1080}
+                  loading="lazy"
+                  className="aspect-[4/5] w-full rounded-lg object-cover shadow-xl"
+                />
+              </div>
             </div>
           </div>
 

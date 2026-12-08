@@ -40,6 +40,19 @@ const Services: React.FC = () => {
 
   const packages: ServicePackage[] = [
     {
+      title: 'DJ + solistă live pentru nuntă',
+      description: 'Momentele cântate live alternează cu mixurile DJ-ului pe parcursul petrecerii. Repertoriul poate include muzică ușoară, de petrecere și populară, în funcție de preferințele voastre.',
+      idealFor: ['Nunți', 'Botezuri', 'Aniversări', 'Petreceri tematice', 'Majorate', 'Evenimente corporate'],
+      features: [
+        'Lumină ambientală profesională',
+        'Jocuri de lumini pentru accentuarea atmosferei',
+        'Sonorizare completă pentru DJ și prestații live',
+        'Fum ușor pentru crearea momentelor de efect',
+      ],
+      icon: <Music2 size={32} className="text-purple-400" />,
+      isPopular: true,
+    },
+    {
       title: 'Pachet DJ Standard',
       description: 'Serviciul nostru de DJ profesionist oferă o experiență muzicală completă, personalizată în funcție de stilul evenimentului tău. Playlist-uri atent selecționate, mixaje dinamice și interacțiune cu publicul – totul pentru o atmosferă memorabilă.',
       idealFor: ['Petreceri private', 'Nunți', 'Botezuri', 'Majorate', 'Evenimente corporate'],
@@ -52,25 +65,13 @@ const Services: React.FC = () => {
       icon: <Radio size={32} className="text-purple-400" />,
     },
     {
-      title: 'Pachet DJ + Solistă/Solist',
-      description: 'Combinăm versatilitatea unui DJ profesionist cu impactul live al unui solist/soliste care interpretează muzică ușoară, de petrecere și populară. Repertoriu adaptabil și prezență scenică ce animă orice tip de public.',
-      idealFor: ['Nunți', 'Botezuri', 'Aniversări', 'Petreceri tematice', 'Majorate', 'Evenimente corporate'],
-      features: [
-        'Lumină ambientală profesională',
-        'Jocuri de lumini pentru accentuarea atmosferei',
-        'Sonorizare completă pentru DJ și prestații live',
-        'Fum ușor pentru crearea momentelor de efect',
-      ],
-      icon: <Music2 size={32} className="text-purple-400" />,
-      isPopular: true,
-    },
-    {
       title: 'Pachet Acustic Premium',
       description: 'Un pachet rafinat ce aduce emoție și eleganță în orice cadru. Combinăm talentul artiștilor live cu mixaje profesionale pentru o experiență muzicală completă.',
       idealFor: ['Evenimente restrânse', 'Recepții', 'Ceremonii', 'Cocktailuri', 'Brunchuri'],
       features: [
         'Solist(ă) vocal cu repertoriu variat (jazz, soul, balade, pop clasic)',
         'Chitarist cu backing vocals',
+        'Percuție live la cajón',
         'Pianistă la cerere',
         'DJ de fundal pentru tranziții line',
         'Lumină ambientală discretă și elegantă',
@@ -91,31 +92,31 @@ const Services: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-accent-500">
-              Pachete și Servicii
+              Muzică pentru nuntă cu DJ și solistă live
             </span>
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-accent-500 mx-auto mb-6"></div>
           <p className="text-gray-300 max-w-2xl mx-auto">
-            Alegeți dintre pachetele noastre de DJ și formație live, adaptate pentru diferite evenimente și bugete.
-            Toate pachetele pot fi personalizate conform cerințelor dumneavoastră specifice.
+            Alegeți pachetul cu DJ și solistă live, varianta cu DJ sau formula acustică cu voce, chitară și cajón.
+            Adaptăm repertoriul și sonorizarea la eveniment.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-3 gap-8">
+        <div className="grid gap-8 md:grid-cols-3 md:gap-y-0">
           {packages.map((pkg, index) => (
             <div
-              key={index}
-              className={`bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800 transition-all duration-700 ${
+              key={pkg.title}
+              className={`relative bg-gray-900 rounded-xl overflow-hidden shadow-lg border border-gray-800 p-6 transition-all duration-700 md:grid md:row-span-6 md:grid-rows-[subgrid] md:pt-[3.25rem] ${pkg.isPopular ? 'pt-[3.25rem]' : ''} ${
                 isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'
               }`}
               style={{ transitionDelay: `${index * 100}ms` }}
             >
               {pkg.isPopular && (
-                <div className="bg-gradient-to-r from-purple-600 to-accent-500 text-white text-center text-sm py-1 font-medium">
+                <div className="absolute inset-x-0 top-0 bg-gradient-to-r from-purple-600 to-accent-500 text-white text-center text-sm py-1 font-medium">
                   Cel Mai Popular
                 </div>
               )}
-              <div className="p-6">
+              <div className="contents">
                 <div className="w-16 h-16 bg-purple-900/30 rounded-full flex items-center justify-center mb-6">
                   {pkg.icon}
                 </div>
@@ -158,8 +159,10 @@ const Services: React.FC = () => {
         </div>
 
         <div className={`mt-16 text-center transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-10'}`}>
-          <p className="text-gray-300 mb-6">
-            Nu găsiți exact ce căutați? Oferim pachete personalizate pentru a se potrivi nevoilor și bugetului dumneavoastră specific.
+          <h3 className="text-xl font-bold mb-3">Cât costă un DJ de nuntă cu solistă?</h3>
+          <p className="text-gray-300 mb-6 max-w-2xl mx-auto">
+            Prețul depinde de formula artistică, localitate, durata programului și echipamentele necesare.
+            Trimite-ne data nunții, locația și pachetul care te interesează pentru o ofertă personalizată.
           </p>
           <a
             href="#contact"

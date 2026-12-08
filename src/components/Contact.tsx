@@ -46,8 +46,8 @@ const Contact: React.FC = () => {
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-accent-500 mx-auto mb-6"></div>
           <p className="text-gray-300 max-w-2xl mx-auto">
-            Pregătit să faci evenimentul tău de neuitat? Contactează-ne astăzi pentru disponibilitate,
-            prețuri și orice întrebări ai putea avea.
+            Spune-ne când și unde are loc nunta. Ne deplasăm în toată România, inclusiv în București,
+            Ilfov și Argeș.
           </p>
         </div>
 
@@ -249,7 +249,7 @@ const Contact: React.FC = () => {
                         minLength={10}
                         maxLength={1000}
                         className="w-full px-4 py-3 rounded-lg bg-gray-800 border border-gray-700 text-white focus:outline-none focus:ring-2 focus:ring-purple-500 focus:border-transparent"
-                        placeholder="Spune-ne despre evenimentul tău, preferințele muzicale și orice cerințe speciale..."
+                        placeholder="Data, localitatea și pachetul de care ești interesat..."
                       ></textarea>
                       <ValidationError prefix="Message" field="message" errors={formState.errors} />
                     </div>

@@ -1,5 +1,5 @@
 import React, { useRef, useState, useEffect } from 'react';
-import { Camera, Video, Mail, ExternalLink, FolderOpen } from 'lucide-react';
+import { Camera, Video, Mail, FolderOpen, ExternalLink } from 'lucide-react';
 
 const Portfolio: React.FC = () => {
   const sectionRef = useRef<HTMLElement>(null);
@@ -39,7 +39,7 @@ const Portfolio: React.FC = () => {
         <div className="text-center mb-16">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-purple-400 to-accent-500">
-              Portofoliul Nostru
+              Filmări de la nunți și evenimente
             </span>
           </h2>
           <div className="w-24 h-1 bg-gradient-to-r from-purple-600 to-accent-500 mx-auto mb-6"></div>
@@ -66,16 +66,21 @@ const Portfolio: React.FC = () => {
                 Vizitează galeria noastră completă cu fotografii și videoclipuri din evenimente anterioare.
               </p>
               
-              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+              <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 justify-center">
                 <a
                   href="https://drive.google.com/drive/folders/1TOUmr2QKGIjDnbp7tMr6XND7cpVlhsNS"
                   target="_blank"
                   rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 rounded-full border-2 border-purple-400 px-8 py-3 font-medium text-purple-300 transition-colors hover:border-purple-300 hover:text-white"
+                >
+                  Galeria completă în Drive <ExternalLink size={16} aria-hidden="true" />
+                </a>
+                <a
+                  href="/portofoliu-video/"
                   className="inline-flex items-center justify-center bg-gradient-to-r from-purple-600 to-accent-500 hover:from-purple-700 hover:to-accent-700 text-white font-medium py-3 px-8 rounded-full transition-all transform hover:scale-105"
                 >
                   <FolderOpen size={20} className="mr-2" />
-                  Vezi Galeria Completă
-                  <ExternalLink size={16} className="ml-2" />
+                  Vezi portofoliul video
                 </a>
                 
                 <a
