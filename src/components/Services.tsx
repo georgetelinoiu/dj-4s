@@ -145,10 +145,14 @@ const Services: React.FC = () => {
 
                 <a
                   href="#contact"
-                  className="flex items-center justify-center gap-2 rounded-full bg-purple-700 px-5 py-3 text-center font-semibold text-white transition-colors hover:bg-purple-600 active:bg-purple-800 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-300"
+                  className={`flex items-center justify-center gap-2 rounded-full px-5 py-3 text-center text-white transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple-300 ${
+                    pkg.isPopular
+                      ? 'bg-gradient-to-r from-purple-600 to-accent-500 font-medium hover:from-purple-700 hover:to-accent-700'
+                      : 'bg-purple-700 font-semibold hover:bg-purple-600 active:bg-purple-800'
+                  }`}
                 >
                   Solicită Ofertă
-                  <ArrowRight size={18} aria-hidden="true" />
+                  {!pkg.isPopular && <ArrowRight size={18} aria-hidden="true" />}
                 </a>
               </div>
             </div>
